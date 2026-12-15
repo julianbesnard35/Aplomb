@@ -1,6 +1,6 @@
 # Aplomb — site public, démo et maquette de l'app
 
-Projet de démonstration (portfolio). Artisan, clients, prix et documents : **tout est inventé**.
+Projet de démonstration (portfolio). Artisan, clients, prix et documents : tout est inventé.
 Aucun secret, aucune base de données, aucun envoi : tout l'état vit en mémoire du navigateur.
 
 ## Lancer
